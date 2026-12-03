@@ -1,13 +1,13 @@
-import TypeTest from './pages/type-test';
+import HomePage from './pages/homepage';
 
 import './App.css';
 
 function App() {
   return (
     <div className="App">
-      <TypeTest />
+      <HomePage />
     </div>
   );
 }
-
+  
 export default App;

@@ -87,6 +87,7 @@
   padding: 12px;
   display: flex;
   text-decoration: none;
+  gap: 16px;
 }
 .container .products .product .sale-tag {
   position: absolute;
