@@ -34,7 +34,7 @@
   width: 100%;
   margin-top: 24px;
 }
-.container div.social a.link {
+.container div.social div.link {
   display: flex;
   align-items: center;
   justify-content: flex-start;
@@ -46,27 +46,27 @@
   border-radius: 8px;
   cursor: pointer;
 }
-.container div.social a.link img.logo {
+.container div.social div.link img.logo {
   width: 40px;
   height: 40px;
   border-radius: 8px;
 }
-.container div.social a.link img.text {
+.container div.social div.link img.text {
   width: auto;
   height: auto;
   max-height: 40px;
   max-width: calc(100% - 50px);
 }
-.container div.social a.link.facebook {
+.container div.social div.link.facebook {
   border-color: #3b5998;
 }
-.container div.social a.link.instagram {
+.container div.social div.link.instagram {
   border-color: #dd2a7b;
 }
-.container div.social a.link.shopee {
+.container div.social div.link.shopee {
   border-color: #ee4d2d;
 }
-.container div.social a.link.shopee .text {
+.container div.social div.link.shopee .text {
   max-height: 30px;
 }
 .container .products {
@@ -88,6 +88,7 @@
   display: flex;
   text-decoration: none;
   gap: 16px;
+  cursor: pointer;
 }
 .container .products .product .sale-tag {
   position: absolute;

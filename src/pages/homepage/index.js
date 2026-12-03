@@ -60,29 +60,31 @@ export default () => {
         Link Facebook, Shopee và sản phẩm mình để ở dưới nha
       </p>
       <div className="social">
-        <a className="link facebook" href="https://www.facebook.com/ngocquy114" target="_blank" rel="noreferrer">
+        <div className="link facebook" onClick={() => window.open("https://www.facebook.com/ngocquy114", '_blank')}>
           <img className="logo" src={ICON_FB} />
           <img className="text" src={TEXT_FB} />
-        </a>
-        <a className="link shopee" href="https://shopee.vn/ngaostore99" target="_blank" rel="noreferrer">
+        </div>
+        <div className="link shopee" onClick={() => window.open("https://shopee.vn/ngaostore99", '_blank')}>
           <img className="logo" src={ICON_SHOPEE} />
           <img className="text" src={TEXT_SHOPEE} />
-        </a>
+        </div>
       </div>
       <div className="products">
-        {data.map(p => (
-          <a key={`${p?.STT}-${p?.NAME}`} className="product" href={p?.SHOPEE_LINK} target="_blank" rel="noreferrer">
-            {p?.DISCOUNT > 0 && <span className="sale-tag">-{p?.DISCOUNT}%</span>}
+        {data.map((p, pIdx) => (
+          <div
+            key={`${pIdx + 1}-${p?.NAME}`}
+            className="product"
+            onClick={() => window.open(p?.SHOPEE_LINK, '_blank')}
+          >
             <img src={p?.IMG} width="120px" height="120px" />
             <div className="info">
               <p className="name">{p?.NAME}</p>
               <p className="description">{p?.DESCRIPTION}</p>
               <div className="price">
                 <span className="dis-price">{formatPrice(p?.PRICE)}</span>
-                {p?.DISCOUNT > 0 && <span className="org-price">{formatPrice(p?.ORIGINAL_PRICE)}</span>}
               </div>
             </div>
-          </a>
+          </div>
         ))}
       </div>
     </div>
